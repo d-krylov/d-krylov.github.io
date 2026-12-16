@@ -1,0 +1,16 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>{{ block "title" . }}{{ .Site.Title }}{{ end }}</title>
+
+{{ $bulma := resources.Get "css/bulma.css" | minify | fingerprint }}
+{{ $bulma_divider := resources.Get "css/bulma-divider.css" | minify | fingerprint }}
+{{ $font_awesome := resources.Get "css/font-awesome.css" | minify | fingerprint }}
+{{ $style := resources.Get "css/style.css" | minify | fingerprint }}
+
+{{ $bundle := slice $bulma $bulma_divider $font_awesome $style | resources.Concat "css/bundle.css" | minify | fingerprint }}
+
+<link rel="stylesheet" href="{{ $bundle.RelPermalink }}" integrity="{{ $bundle.Data.Integrity }}">
+
+
+

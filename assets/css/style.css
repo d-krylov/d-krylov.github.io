@@ -1,0 +1,60 @@
+@font-face {
+  font-family: 'MedievalSharp';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/medieval_sharp.woff2') format('woff2');
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.medieval-sharp {
+  font-family: 'MedievalSharp', system-ui, sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+html {
+  height: 100%;
+  background: url("/images/background/medieval.webp") no-repeat center center fixed;
+  background-size: cover;
+}
+
+main {
+  flex: 1; /* Занимает всё свободное пространство и толкает футер вниз */
+}
+
+#avatar {
+  border-radius: 50%;
+  max-width: 500px;
+  height: auto;
+}
+
+.footer {
+  padding: 1rem 1.5rem;
+  font-size: 0.875rem;
+  background-color: transparent;
+  border-top: 1px solid #201e1e;
+}
+
+.divider.is-vertical {
+  padding: 0 1rem;
+}
+
+.divider.is-vertical::before,
+.divider.is-vertical::after {
+  margin: 0 !important;
+  border-left-width: 2px;
+  border-left-style: solid;
+}
+
+@media screen and (min-width: 769px) {
+  .columns.is-fullheight {
+    min-height: 100vh;
+    margin-bottom: 0;
+  }
+}
