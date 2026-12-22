@@ -30,6 +30,7 @@ title = "Blog"
 * [Woett's Blog](https://bylosingallgenerality.wordpress.com/)
 * [Todd and Vishal's blog](https://topologicalmusings.wordpress.com/)
 * [The Unapologetic Mathematician](https://unapologetic.wordpress.com/)
+* [Олимпиадная комбинаторика](https://mitiakrokhalev-lab.github.io/olimp-kombinatorika/)
 
 ## Programming Languages
 
@@ -46,6 +47,7 @@ title = "Blog"
 * [The blog at the bottom of the sea](https://blog.demofox.org/)
 * [Jacco's Blog](https://jacco.ompf2.com/)
 * [Paul Bourke](https://paulbourke.net/)
+* [reindernijhoff.net](https://reindernijhoff.net/)
 * [Procedural World](https://procworld.blogspot.com/)
 
 ## Computer Science
